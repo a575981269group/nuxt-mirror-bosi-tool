@@ -1,0 +1,464 @@
+
+.bosi-bh26 {
+    --bh-accent: #f5c518;
+    --bh-bg: #000;
+    --bh-card: #171717;
+    --bh-card2: #222;
+    --bh-white: #fff;
+    --bh-muted: #c4c4c4;
+    background: var(--bh-bg);
+    color: var(--bh-white);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    overflow: hidden;
+}
+.bosi-bh26 * {
+    box-sizing: border-box;
+}
+.bosi-bh26 p {
+    color: #fff !important;
+    margin: 0 0 15px;
+}
+.bosi-bh26 h2,
+.bosi-bh26 h3 {
+    color: #fff !important;
+    margin: 0;
+    line-height: 1.3;
+}
+.bosi-bh26 a {
+    color: var(--bh-accent) !important;
+    text-decoration: none;
+}
+.bosi-bh26 a:hover {
+    text-decoration: underline;
+}
+.bosi-bh26 img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+.bosi-bh26 .bh26-wrap {
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.bosi-bh26 .bh26-intro {
+    padding: 36px 0 28px;
+}
+.bosi-bh26 .bh26-intro p {
+    max-width: 1080px;
+    font-size: 16px;
+}
+.bosi-bh26 .bh26-visual {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(280px, .8fr);
+    background: #101010;
+    border: 1px solid #333;
+}
+.bosi-bh26 .bh26-visual-img {
+    min-width: 0;
+    padding: 20px;
+    background: #0b0b0b;
+}
+.bosi-bh26 .bh26-visual-img img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+}
+.bosi-bh26 .bh26-visual-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 34px;
+    border-left: 1px solid #333;
+}
+.bosi-bh26 .bh26-eyebrow {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: var(--bh-accent) !important;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.bosi-bh26 .bh26-visual-side h2 {
+    margin-bottom: 17px;
+    font-size: clamp(27px, 3vw, 39px);
+}
+.bosi-bh26 .bh26-visual-side p {
+    color: #ccc !important;
+    font-size: 15px;
+}
+.bosi-bh26 .bh26-metric {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 15px;
+    border-top: 1px solid #444;
+}
+.bosi-bh26 .bh26-metric-item {
+    padding: 17px 12px 12px 0;
+    border-bottom: 1px solid #444;
+}
+.bosi-bh26 .bh26-metric-item:nth-child(odd) {
+    border-right: 1px solid #444;
+}
+.bosi-bh26 .bh26-metric-item:nth-child(even) {
+    padding-left: 15px;
+}
+.bosi-bh26 .bh26-metric-item strong {
+    display: block;
+    color: var(--bh-accent) !important;
+    font-size: 25px;
+    line-height: 1.2;
+}
+.bosi-bh26 .bh26-metric-item span {
+    display: block;
+    margin-top: 5px;
+    color: #bbb !important;
+    font-size: 12px;
+}
+.bosi-bh26 .bh26-section {
+    padding: 70px 0;
+}
+.bosi-bh26 .bh26-heading {
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    gap: 18px;
+    align-items: center;
+    margin-bottom: 32px;
+}
+.bosi-bh26 .bh26-heading-num {
+    color: var(--bh-accent) !important;
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1;
+}
+.bosi-bh26 .bh26-heading h2 {
+    font-size: clamp(25px, 3vw, 34px);
+}
+.bosi-bh26 .bh26-heading p {
+    margin: 7px 0 0;
+    color: #aaa !important;
+    font-size: 13px;
+}
+.bosi-bh26 .bh26-spec-layout {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 28px;
+    align-items: stretch;
+}
+.bosi-bh26 .bh26-spec-intro {
+    padding: 28px 24px;
+    background: var(--bh-accent);
+    color: #000 !important;
+}
+.bosi-bh26 .bh26-spec-intro h3 {
+    color: #000 !important;
+    margin-bottom: 13px;
+    font-size: 24px;
+}
+.bosi-bh26 .bh26-spec-intro p {
+    color: #171717 !important;
+    font-size: 14px;
+}
+.bosi-bh26 .bh26-spec-intro strong {
+    color: #000 !important;
+}
+.bosi-bh26 .bh26-spec-table-wrap {
+    overflow-x: auto;
+    background: #fff;
+}
+.bosi-bh26 .bh26-spec-table {
+    width: 100%;
+    min-width: 460px;
+    border-collapse: collapse;
+}
+.bosi-bh26 .bh26-spec-table th,
+.bosi-bh26 .bh26-spec-table td {
+    padding: 13px 17px;
+    border-bottom: 1px solid #e5e5e5;
+    color: #171717 !important;
+    text-align: left;
+    font-size: 14px;
+}
+.bosi-bh26 .bh26-spec-table th {
+    width: 43%;
+    background: #f1f1f1;
+    font-weight: 700;
+}
+.bosi-bh26 .bh26-spec-table tr:last-child th,
+.bosi-bh26 .bh26-spec-table tr:last-child td {
+    border-bottom: 0;
+}
+.bosi-bh26 .bh26-range {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    margin-top: 25px;
+}
+.bosi-bh26 .bh26-range-item {
+    min-height: 135px;
+    padding: 20px;
+    background: #1b1b1b;
+    border-bottom: 3px solid var(--bh-accent);
+}
+.bosi-bh26 .bh26-range-item strong {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--bh-accent) !important;
+    font-size: 24px;
+}
+.bosi-bh26 .bh26-range-item span {
+    color: #ccc !important;
+    font-size: 13px;
+}
+.bosi-bh26 .bh26-app-grid {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 14px;
+}
+.bosi-bh26 .bh26-app-main {
+    grid-row: span 2;
+    min-height: 390px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: var(--bh-accent);
+}
+.bosi-bh26 .bh26-app-main h3,
+.bosi-bh26 .bh26-app-main p,
+.bosi-bh26 .bh26-app-main span {
+    color: #000 !important;
+}
+.bosi-bh26 .bh26-app-main h3 {
+    margin-bottom: 12px;
+    font-size: 28px;
+}
+.bosi-bh26 .bh26-app-main p {
+    max-width: 500px;
+    margin-bottom: 0;
+}
+.bosi-bh26 .bh26-app-main span {
+    margin-bottom: auto;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+.bosi-bh26 .bh26-app-small {
+    min-height: 188px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: #1b1b1b;
+    border: 1px solid #333;
+}
+.bosi-bh26 .bh26-app-small span {
+    margin-bottom: auto;
+    color: var(--bh-accent) !important;
+    font-size: 12px;
+    font-weight: 700;
+}
+.bosi-bh26 .bh26-app-small h3 {
+    margin: 12px 0 7px;
+    font-size: 19px;
+}
+.bosi-bh26 .bh26-app-small p {
+    margin: 0;
+    color: #bbb !important;
+    font-size: 13px;
+}
+.bosi-bh26 .bh26-benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: #393939;
+    border: 1px solid #393939;
+}
+.bosi-bh26 .bh26-benefit {
+    min-height: 190px;
+    padding: 25px 20px;
+    background: #111;
+}
+.bosi-bh26 .bh26-benefit b {
+    display: block;
+    margin-bottom: 17px;
+    color: var(--bh-accent) !important;
+    font-size: 28px;
+}
+.bosi-bh26 .bh26-benefit h3 {
+    margin-bottom: 9px;
+    font-size: 17px;
+}
+.bosi-bh26 .bh26-benefit p {
+    margin: 0;
+    color: #bdbdbd !important;
+    font-size: 13px;
+}
+.bosi-bh26 .bh26-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+.bosi-bh26 .bh26-gallery-item {
+    padding: 14px;
+    background: #181818;
+    border: 1px solid #383838;
+}
+.bosi-bh26 .bh26-gallery-item img {
+    width: 100%;
+    height: 270px;
+    object-fit: contain;
+    background: #0b0b0b;
+}
+.bosi-bh26 .bh26-gallery-item p {
+    margin: 12px 3px 0;
+    color: #ccc !important;
+    font-size: 13px;
+    text-align: center;
+}
+.bosi-bh26 .bh26-supplier {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 30px;
+    padding: 36px;
+    background: #171717;
+    border: 1px solid #393939;
+    border-top: 4px solid var(--bh-accent);
+}
+.bosi-bh26 .bh26-supplier h2 {
+    font-size: 29px;
+}
+.bosi-bh26 .bh26-supplier p {
+    color: #ccc !important;
+    font-size: 14px;
+}
+.bosi-bh26 .bh26-supplier-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    margin-top: 18px;
+}
+.bosi-bh26 .bh26-supplier-links a {
+    padding-bottom: 3px;
+    border-bottom: 1px solid var(--bh-accent);
+    font-size: 13px;
+}
+.bosi-bh26 .bh26-faq {
+    border-top: 1px solid #444;
+}
+.bosi-bh26 .bh26-faq details {
+    padding: 19px 4px;
+    border-bottom: 1px solid #444;
+}
+.bosi-bh26 .bh26-faq summary {
+    position: relative;
+    padding-right: 35px;
+    color: #fff !important;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+}
+.bosi-bh26 .bh26-faq summary::-webkit-details-marker {
+    display: none;
+}
+.bosi-bh26 .bh26-faq summary:after {
+    content: "+";
+    position: absolute;
+    top: -4px;
+    right: 5px;
+    color: var(--bh-accent);
+    font-size: 24px;
+}
+.bosi-bh26 .bh26-faq details[open] summary:after {
+    content: "−";
+}
+.bosi-bh26 .bh26-faq details p {
+    margin: 12px 0 0;
+    max-width: 950px;
+    color: #bbb !important;
+    font-size: 14px;
+}
+.bosi-bh26 .bh26-cta {
+    padding: 48px 20px;
+    background: var(--bh-accent);
+    text-align: center;
+}
+.bosi-bh26 .bh26-cta h2,
+.bosi-bh26 .bh26-cta p {
+    color: #000 !important;
+}
+.bosi-bh26 .bh26-cta h2 {
+    margin-bottom: 12px;
+    font-size: clamp(25px, 3vw, 35px);
+}
+.bosi-bh26 .bh26-cta p {
+    max-width: 720px;
+    margin: 0 auto 22px;
+}
+.bosi-bh26 .bh26-cta a {
+    display: inline-block;
+    padding: 13px 30px;
+    background: #000;
+    color: #fff !important;
+    font-size: 14px;
+    font-weight: 700;
+}
+@media (max-width: 850px) {
+    .bosi-bh26 .bh26-visual,
+    .bosi-bh26 .bh26-spec-layout,
+    .bosi-bh26 .bh26-supplier {
+        grid-template-columns: 1fr;
+    }
+    .bosi-bh26 .bh26-visual-side {
+        border-left: 0;
+        border-top: 1px solid #333;
+    }
+    .bosi-bh26 .bh26-benefit-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    .bosi-bh26 .bh26-section {
+        padding: 48px 0;
+    }
+    .bosi-bh26 .bh26-visual-side {
+        padding: 24px;
+    }
+    .bosi-bh26 .bh26-heading {
+        grid-template-columns: 45px 1fr;
+        gap: 12px;
+    }
+    .bosi-bh26 .bh26-heading-num {
+        font-size: 29px;
+    }
+    .bosi-bh26 .bh26-range,
+    .bosi-bh26 .bh26-app-grid,
+    .bosi-bh26 .bh26-gallery {
+        grid-template-columns: 1fr;
+    }
+    .bosi-bh26 .bh26-app-main {
+        grid-row: auto;
+        min-height: 260px;
+    }
+    .bosi-bh26 .bh26-benefit-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .bosi-bh26 .bh26-benefit {
+        min-height: 175px;
+        padding: 18px 14px;
+    }
+    .bosi-bh26 .bh26-gallery-item img {
+        height: 220px;
+    }
+    .bosi-bh26 .bh26-supplier {
+        padding: 25px 20px;
+    }
+}
+@media (max-width: 380px) {
+    .bosi-bh26 .bh26-benefit-grid {
+        grid-template-columns: 1fr;
+    }
+}

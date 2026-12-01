@@ -1,0 +1,543 @@
+
+.bosi-gasgun-page {
+    --bg: #090909;
+    --panel: #151515;
+    --panel-2: #1d1d1d;
+    --yellow: #f5c518;
+    --white: #ffffff;
+    --muted: #c5c5c5;
+    --line: #393939;
+    background: var(--bg);
+    color: var(--white) !important;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    width: 100%;
+    overflow: hidden;
+}
+.bosi-gasgun-page,
+.bosi-gasgun-page * {
+    box-sizing: border-box;
+}
+.bosi-gasgun-page p,
+.bosi-gasgun-page li,
+.bosi-gasgun-page td,
+.bosi-gasgun-page th,
+.bosi-gasgun-page span {
+    color: inherit;
+}
+.bosi-gasgun-page p {
+    margin: 0 0 16px;
+    color: #dedede !important;
+    font-size: 15px;
+}
+.bosi-gasgun-page a {
+    color: var(--yellow) !important;
+    text-decoration: underline;
+    text-decoration-color: rgba(245,197,24,.55);
+    text-underline-offset: 3px;
+}
+.bosi-gasgun-page a:hover {
+    color: #ffffff !important;
+    text-decoration-color: #ffffff;
+}
+.bosi-gasgun-page h2,
+.bosi-gasgun-page h3 {
+    color: var(--white) !important;
+    line-height: 1.25;
+    margin: 0;
+}
+.bosi-gasgun-page h2 {
+    font-size: clamp(25px, 3vw, 36px);
+    font-weight: 800;
+}
+.bosi-gasgun-page h3 {
+    font-size: 19px;
+    font-weight: 700;
+}
+.bosi-gasgun-page .bg-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 34px 22px 60px;
+}
+.bosi-gasgun-page .bg-intro {
+    max-width: 980px;
+    margin-bottom: 38px;
+}
+.bosi-gasgun-page .bg-intro p {
+    font-size: 16px;
+    line-height: 1.85;
+}
+.bosi-gasgun-page .bg-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(300px, .92fr);
+    gap: 34px;
+    align-items: stretch;
+    margin: 30px 0 64px;
+}
+.bosi-gasgun-page .bg-hero-image {
+    position: relative;
+    min-height: 390px;
+    background: #171717;
+    border: 1px solid #353535;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+.bosi-gasgun-page .bg-hero-image img {
+    display: block;
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+}
+.bosi-gasgun-page .bg-hero-image:after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 34%;
+    height: 5px;
+    background: var(--yellow);
+}
+.bosi-gasgun-page .bg-hero-copy {
+    background: var(--yellow);
+    color: #111111 !important;
+    padding: 34px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.bosi-gasgun-page .bg-kicker {
+    color: #29220a !important;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+.bosi-gasgun-page .bg-hero-copy h2 {
+    color: #111111 !important;
+    font-size: clamp(27px, 3vw, 38px);
+    margin-bottom: 18px;
+}
+.bosi-gasgun-page .bg-hero-copy p {
+    color: #252525 !important;
+    font-size: 15px;
+}
+.bosi-gasgun-page .bg-hero-copy a {
+    color: #111111 !important;
+    font-weight: 800;
+    text-decoration-color: #111111;
+}
+.bosi-gasgun-page .bg-hero-points {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 12px;
+}
+.bosi-gasgun-page .bg-hero-point {
+    border-top: 1px solid rgba(0,0,0,.35);
+    padding-top: 10px;
+}
+.bosi-gasgun-page .bg-hero-point strong {
+    display: block;
+    color: #111111 !important;
+    font-size: 23px;
+    line-height: 1.2;
+}
+.bosi-gasgun-page .bg-hero-point span {
+    display: block;
+    color: #292929 !important;
+    font-size: 12px;
+    margin-top: 4px;
+}
+.bosi-gasgun-page .bg-section {
+    margin-top: 66px;
+}
+.bosi-gasgun-page .bg-section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 18px;
+    margin-bottom: 26px;
+}
+.bosi-gasgun-page .bg-section-head p {
+    max-width: 480px;
+    margin: 0;
+    color: var(--muted) !important;
+    font-size: 14px;
+}
+.bosi-gasgun-page .bg-section-index {
+    color: var(--yellow) !important;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 8px;
+}
+.bosi-gasgun-page .bg-drive-layout {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 26px;
+}
+.bosi-gasgun-page .bg-drive-label {
+    background: var(--yellow);
+    padding: 28px;
+    color: #111111 !important;
+}
+.bosi-gasgun-page .bg-drive-label h3 {
+    color: #111111 !important;
+    font-size: 25px;
+    margin-bottom: 14px;
+}
+.bosi-gasgun-page .bg-drive-label p {
+    color: #292929 !important;
+}
+.bosi-gasgun-page .bg-drive-detail {
+    border: 1px solid var(--line);
+    background: var(--panel);
+    padding: 28px;
+}
+.bosi-gasgun-page .bg-drive-detail p:last-child {
+    margin-bottom: 0;
+}
+.bosi-gasgun-page .bg-drive-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+.bosi-gasgun-page .bg-step {
+    border-top: 3px solid var(--yellow);
+    background: #202020;
+    padding: 17px 15px;
+    min-height: 112px;
+}
+.bosi-gasgun-page .bg-step b {
+    display: block;
+    color: var(--yellow) !important;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+.bosi-gasgun-page .bg-step span {
+    display: block;
+    color: #e5e5e5 !important;
+    font-size: 13px;
+}
+.bosi-gasgun-page .bg-spec-shell {
+    border: 1px solid #444444;
+    background: #111111;
+    padding: 26px;
+}
+.bosi-gasgun-page .bg-spec-top {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 24px;
+}
+.bosi-gasgun-page .bg-spec-stat {
+    background: var(--yellow);
+    color: #111111 !important;
+    padding: 17px 13px;
+    min-height: 100px;
+}
+.bosi-gasgun-page .bg-spec-stat strong {
+    display: block;
+    color: #111111 !important;
+    font-size: clamp(20px, 2vw, 27px);
+    line-height: 1.2;
+}
+.bosi-gasgun-page .bg-spec-stat span {
+    display: block;
+    color: #292929 !important;
+    font-size: 12px;
+    margin-top: 8px;
+}
+.bosi-gasgun-page .bg-spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+.bosi-gasgun-page .bg-spec-table td {
+    border-bottom: 1px solid #333333;
+    padding: 13px 15px;
+    font-size: 14px;
+    color: #e7e7e7 !important;
+    overflow-wrap: anywhere;
+    vertical-align: top;
+}
+.bosi-gasgun-page .bg-spec-table tr:last-child td {
+    border-bottom: 0;
+}
+.bosi-gasgun-page .bg-spec-table td:first-child {
+    width: 42%;
+    color: #bcbcbc !important;
+}
+.bosi-gasgun-page .bg-spec-table td:last-child {
+    color: #ffffff !important;
+    font-weight: 600;
+}
+.bosi-gasgun-page .bg-spec-table tr:nth-child(even) {
+    background: #1b1b1b;
+}
+.bosi-gasgun-page .bg-nail-band {
+    margin-top: 20px;
+    padding: 18px 20px;
+    background: #222222;
+    border-left: 4px solid var(--yellow);
+}
+.bosi-gasgun-page .bg-nail-band strong {
+    color: var(--yellow) !important;
+}
+.bosi-gasgun-page .bg-application-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    align-items: center;
+}
+.bosi-gasgun-page .bg-application-image {
+    background: #191919;
+    padding: 16px;
+    border: 1px solid #383838;
+}
+.bosi-gasgun-page .bg-application-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+.bosi-gasgun-page .bg-application-copy {
+    border-left: 4px solid var(--yellow);
+    padding: 8px 0 8px 25px;
+}
+.bosi-gasgun-page .bg-application-list {
+    list-style: none;
+    margin: 20px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 16px;
+}
+.bosi-gasgun-page .bg-application-list li {
+    position: relative;
+    padding: 10px 10px 10px 28px;
+    background: #191919;
+    color: #eeeeee !important;
+    font-size: 14px;
+}
+.bosi-gasgun-page .bg-application-list li:before {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    left: 11px;
+    top: 17px;
+    background: var(--yellow);
+}
+.bosi-gasgun-page .bg-compare-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+.bosi-gasgun-page .bg-compare-card {
+    background: var(--panel);
+    border: 1px solid #393939;
+    padding: 23px;
+    min-height: 245px;
+    display: flex;
+    flex-direction: column;
+}
+.bosi-gasgun-page .bg-compare-card.bg-featured {
+    border-top: 5px solid var(--yellow);
+    background: #222222;
+}
+.bosi-gasgun-page .bg-compare-card h3 {
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+.bosi-gasgun-page .bg-compare-card p {
+    font-size: 14px;
+    color: #d0d0d0 !important;
+    margin-bottom: 12px;
+}
+.bosi-gasgun-page .bg-compare-tag {
+    display: inline-block;
+    align-self: flex-start;
+    background: var(--yellow);
+    color: #111111 !important;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 4px 9px;
+    margin-bottom: 13px;
+}
+.bosi-gasgun-page .bg-compare-card strong {
+    color: var(--yellow) !important;
+}
+.bosi-gasgun-page .bg-compare-note {
+    margin-top: 18px;
+    color: #aaaaaa !important;
+    font-size: 12px;
+}
+.bosi-gasgun-page .bg-supply-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+.bosi-gasgun-page .bg-supply-image {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+.bosi-gasgun-page .bg-supply-image figure {
+    margin: 0;
+    background: #1a1a1a;
+    padding: 12px;
+    border: 1px solid #383838;
+}
+.bosi-gasgun-page .bg-supply-image img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    display: block;
+}
+.bosi-gasgun-page .bg-supply-image figcaption {
+    color: #cfcfcf !important;
+    font-size: 12px;
+    padding-top: 10px;
+}
+.bosi-gasgun-page .bg-supply-copy {
+    padding: 25px;
+    background: #181818;
+    border-left: 4px solid var(--yellow);
+}
+.bosi-gasgun-page .bg-supply-copy h3 {
+    margin-bottom: 14px;
+}
+.bosi-gasgun-page .bg-supply-copy ul {
+    padding-left: 19px;
+    margin: 16px 0;
+}
+.bosi-gasgun-page .bg-supply-copy li {
+    color: #dedede !important;
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+.bosi-gasgun-page .bg-faq-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+.bosi-gasgun-page .bg-faq-item {
+    background: #171717;
+    border: 1px solid #363636;
+    padding: 21px;
+    min-height: 150px;
+}
+.bosi-gasgun-page .bg-faq-item h3 {
+    color: var(--yellow) !important;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.bosi-gasgun-page .bg-faq-item p {
+    font-size: 14px;
+    margin: 0;
+}
+.bosi-gasgun-page .bg-cta {
+    margin-top: 68px;
+    background: var(--yellow);
+    padding: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+.bosi-gasgun-page .bg-cta h2 {
+    color: #111111 !important;
+    font-size: clamp(24px, 3vw, 32px);
+    margin-bottom: 9px;
+}
+.bosi-gasgun-page .bg-cta p {
+    color: #292929 !important;
+    margin: 0;
+    max-width: 700px;
+}
+.bosi-gasgun-page .bg-cta-button {
+    display: inline-block;
+    flex: 0 0 auto;
+    background: #111111;
+    color: #ffffff !important;
+    padding: 14px 24px;
+    font-weight: 800;
+    text-decoration: none !important;
+    border: 2px solid #111111;
+    text-align: center;
+}
+.bosi-gasgun-page .bg-cta-button:hover {
+    background: #ffffff;
+    color: #111111 !important;
+}
+@media (max-width: 800px) {
+    .bosi-gasgun-page .bg-hero,
+    .bosi-gasgun-page .bg-drive-layout,
+    .bosi-gasgun-page .bg-application-grid,
+    .bosi-gasgun-page .bg-supply-layout {
+        grid-template-columns: 1fr;
+    }
+    .bosi-gasgun-page .bg-hero-image {
+        min-height: 280px;
+    }
+    .bosi-gasgun-page .bg-spec-top {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .bosi-gasgun-page .bg-compare-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .bosi-gasgun-page .bg-section-head {
+        display: block;
+    }
+    .bosi-gasgun-page .bg-section-head p {
+        margin-top: 12px;
+    }
+    .bosi-gasgun-page .bg-cta {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+@media (max-width: 520px) {
+    .bosi-gasgun-page .bg-wrap {
+        padding: 25px 14px 42px;
+    }
+    .bosi-gasgun-page .bg-hero-copy {
+        padding: 25px 20px;
+    }
+    .bosi-gasgun-page .bg-drive-steps,
+    .bosi-gasgun-page .bg-compare-grid,
+    .bosi-gasgun-page .bg-faq-list {
+        grid-template-columns: 1fr;
+    }
+    .bosi-gasgun-page .bg-spec-shell {
+        padding: 13px;
+    }
+    .bosi-gasgun-page .bg-spec-table td {
+        padding: 11px 8px;
+        font-size: 13px;
+    }
+    .bosi-gasgun-page .bg-application-list {
+        grid-template-columns: 1fr;
+    }
+    .bosi-gasgun-page .bg-supply-image {
+        grid-template-columns: 1fr;
+    }
+    .bosi-gasgun-page .bg-supply-image img {
+        height: auto;
+        max-height: 240px;
+    }
+    .bosi-gasgun-page .bg-cta {
+        padding: 25px 20px;
+    }
+    .bosi-gasgun-page .bg-cta-button {
+        width: 100%;
+    }
+}

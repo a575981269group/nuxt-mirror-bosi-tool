@@ -1,0 +1,236 @@
+
+.bosi-chainsaw{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#0b0b0b;
+    color:#f2f2f2;
+    line-height:1.75;
+    padding:0;
+}
+.bosi-chainsaw *{
+    box-sizing:border-box;
+}
+.bosi-chainsaw h2{
+    margin:0 0 24px;
+    color:#f5c518;
+    font-size:30px;
+    line-height:1.25;
+    font-weight:700;
+}
+.bosi-chainsaw h3{
+    margin:0 0 12px;
+    color:#f5c518;
+    font-size:19px;
+    line-height:1.4;
+}
+.bosi-chainsaw p{
+    margin:0 0 18px;
+    color:#eeeeee;
+}
+.bosi-chainsaw strong{
+    color:#f5c518;
+}
+.bosi-chainsaw a{
+    color:#f5c518;
+    text-decoration:underline;
+    text-underline-offset:3px;
+}
+.bosi-chainsaw a:hover{
+    color:#ffffff;
+}
+.bosi-chainsaw .intro{
+    padding:34px 34px 30px;
+    border-left:5px solid #f5c518;
+    background:#151515;
+    margin-bottom:34px;
+}
+.bosi-chainsaw .intro p:last-child{
+    margin-bottom:0;
+}
+.bosi-chainsaw .visual{
+    margin:30px 0 42px;
+    text-align:center;
+}
+.bosi-chainsaw .visual img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+.bosi-chainsaw .section{
+    margin:0 0 44px;
+}
+.bosi-chainsaw .section-head{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom:22px;
+}
+.bosi-chainsaw .section-head span{
+    width:38px;
+    height:38px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    background:#f5c518;
+    color:#0b0b0b;
+    font-weight:800;
+    border-radius:50%;
+    flex:none;
+}
+.bosi-chainsaw .section-head h2{
+    margin:0;
+}
+.bosi-chainsaw .spec-wrap{
+    overflow-x:auto;
+    border:1px solid #333;
+    background:#111;
+}
+.bosi-chainsaw table{
+    width:100%;
+    border-collapse:collapse;
+    min-width:720px;
+}
+.bosi-chainsaw td{
+    padding:15px 16px;
+    border-bottom:1px solid #303030;
+    border-right:1px solid #303030;
+    vertical-align:top;
+}
+.bosi-chainsaw tr:first-child td{
+    background:#f5c518;
+    color:#0b0b0b;
+    font-weight:700;
+}
+.bosi-chainsaw tr:nth-child(even) td{
+    background:#171717;
+}
+.bosi-chainsaw tr:nth-child(odd):not(:first-child) td{
+    background:#101010;
+}
+.bosi-chainsaw td p{
+    color:inherit;
+    margin:0;
+}
+.bosi-chainsaw .feature-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:16px;
+}
+.bosi-chainsaw .feature{
+    background:#151515;
+    border:1px solid #303030;
+    padding:24px;
+    position:relative;
+}
+.bosi-chainsaw .feature:before{
+    content:"";
+    display:block;
+    width:28px;
+    height:4px;
+    background:#f5c518;
+    margin-bottom:16px;
+}
+.bosi-chainsaw .feature p{
+    margin-bottom:0;
+}
+.bosi-chainsaw .selection{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:16px;
+}
+.bosi-chainsaw .selection-card{
+    background:#f5c518;
+    color:#0b0b0b;
+    padding:25px 22px;
+}
+.bosi-chainsaw .selection-card h3{
+    color:#0b0b0b;
+}
+.bosi-chainsaw .selection-card p{
+    color:#161616;
+    margin-bottom:0;
+}
+.bosi-chainsaw .procurement{
+    background:#151515;
+    border-top:3px solid #f5c518;
+    border-bottom:3px solid #f5c518;
+    padding:30px 32px;
+}
+.bosi-chainsaw .procurement p:last-child{
+    margin-bottom:0;
+}
+.bosi-chainsaw .faq{
+    border-top:1px solid #333;
+}
+.bosi-chainsaw .faq-item{
+    padding:22px 0;
+    border-bottom:1px solid #333;
+}
+.bosi-chainsaw .faq-item h3{
+    color:#ffffff;
+}
+.bosi-chainsaw .faq-item h3 span{
+    color:#f5c518;
+}
+.bosi-chainsaw .faq-item p{
+    margin-bottom:0;
+}
+.bosi-chainsaw .media-row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+    margin:30px 0 44px;
+}
+.bosi-chainsaw .media-row img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+.bosi-chainsaw .cta{
+    margin-top:48px;
+    padding:42px 30px;
+    background:#f5c518;
+    color:#0b0b0b;
+    text-align:center;
+}
+.bosi-chainsaw .cta h2{
+    color:#0b0b0b;
+    margin-bottom:12px;
+}
+.bosi-chainsaw .cta p{
+    color:#171717;
+    max-width:760px;
+    margin:0 auto 24px;
+}
+.bosi-chainsaw .cta-button{
+    display:inline-block;
+    padding:14px 30px;
+    background:#0b0b0b;
+    color:#f5c518;
+    text-decoration:none;
+    font-weight:700;
+    border:2px solid #0b0b0b;
+}
+.bosi-chainsaw .cta-button:hover{
+    background:#ffffff;
+    color:#0b0b0b;
+}
+@media(max-width:760px){
+    .bosi-chainsaw{
+        padding:0;
+    }
+    .bosi-chainsaw .intro,
+    .bosi-chainsaw .procurement{
+        padding:24px 20px;
+    }
+    .bosi-chainsaw h2{
+        font-size:25px;
+    }
+    .bosi-chainsaw .feature-grid,
+    .bosi-chainsaw .selection,
+    .bosi-chainsaw .media-row{
+        grid-template-columns:1fr;
+    }
+    .bosi-chainsaw td{
+        padding:12px;
+    }
+}

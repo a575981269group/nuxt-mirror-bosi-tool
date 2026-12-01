@@ -1,0 +1,660 @@
+
+.bosi-drill-page {
+    --bd-yellow: #f5c518;
+    --bd-black: #151515;
+    --bd-text: #292929;
+    --bd-muted: #686868;
+    --bd-light: #f5f5f2;
+    --bd-line: #e5e5e1;
+    color: var(--bd-text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    width: 100%;
+    overflow: hidden;
+}
+.bosi-drill-page * {
+    box-sizing: border-box;
+}
+.bosi-drill-page img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+.bosi-drill-page a {
+    color: inherit;
+    text-decoration: none;
+}
+.bosi-drill-page p {
+    margin: 0 0 16px;
+}
+.bosi-drill-page h2,
+.bosi-drill-page h3 {
+    margin: 0;
+    line-height: 1.25;
+}
+.bosi-drill-page .bd-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(300px, .92fr);
+    background: var(--bd-black);
+    align-items: stretch;
+    margin: 0 0 54px;
+}
+.bosi-drill-page .bd-intro-copy {
+    padding: 48px 42px;
+    align-self: center;
+}
+.bosi-drill-page .bd-intro-copy,
+.bosi-drill-page .bd-intro-copy * {
+    color: #fff !important;
+}
+.bosi-drill-page .bd-intro-copy p {
+    font-size: 16px;
+    line-height: 1.85;
+}
+.bosi-drill-page .bd-intro-copy p:last-child {
+    margin-bottom: 0;
+}
+.bosi-drill-page .bd-intro-image {
+    min-height: 360px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px;
+    background: #ededeb;
+}
+.bosi-drill-page .bd-intro-image img {
+    width: 100%;
+    max-height: 430px;
+    object-fit: contain;
+}
+.bosi-drill-page .bd-section {
+    margin: 0 0 58px;
+}
+.bosi-drill-page .bd-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+.bosi-drill-page .bd-heading-mark {
+    width: 7px;
+    height: 42px;
+    flex: 0 0 7px;
+    background: var(--bd-yellow);
+}
+.bosi-drill-page .bd-heading h2 {
+    color: var(--bd-black);
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 800;
+}
+.bosi-drill-page .bd-heading p {
+    color: var(--bd-muted);
+    font-size: 14px;
+    margin: 5px 0 0;
+}
+.bosi-drill-page .bd-spec-wrap {
+    border: 1px solid var(--bd-line);
+    background: #fff;
+}
+.bosi-drill-page .bd-spec-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--bd-black);
+}
+.bosi-drill-page .bd-spec-model {
+    padding: 22px 26px;
+    border-right: 1px solid #444;
+}
+.bosi-drill-page .bd-spec-model:last-child {
+    border-right: 0;
+}
+.bosi-drill-page .bd-spec-model,
+.bosi-drill-page .bd-spec-model * {
+    color: #fff !important;
+}
+.bosi-drill-page .bd-spec-model strong {
+    display: block;
+    color: var(--bd-yellow) !important;
+    font-size: 27px;
+    margin-bottom: 3px;
+}
+.bosi-drill-page .bd-spec-model span {
+    font-size: 14px;
+}
+.bosi-drill-page .bd-spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+.bosi-drill-page .bd-spec-table th,
+.bosi-drill-page .bd-spec-table td {
+    padding: 15px 18px;
+    border-bottom: 1px solid var(--bd-line);
+    text-align: left;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+.bosi-drill-page .bd-spec-table th {
+    width: 25%;
+    background: #f1f1ed;
+    color: #292929 !important;
+    font-weight: 700;
+}
+.bosi-drill-page .bd-spec-table td {
+    width: 25%;
+    color: #292929 !important;
+    background: #fff;
+}
+.bosi-drill-page .bd-spec-table tr:last-child th,
+.bosi-drill-page .bd-spec-table tr:last-child td {
+    border-bottom: 0;
+}
+.bosi-drill-page .bd-spec-note {
+    padding: 18px 22px;
+    background: #fff9df;
+    border-top: 1px solid #f0e2a7;
+    color: #292929 !important;
+    font-size: 14px;
+}
+.bosi-drill-page .bd-spec-note strong {
+    color: #171717 !important;
+}
+.bosi-drill-page .bd-dual-panel {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+.bosi-drill-page .bd-voltage-card {
+    position: relative;
+    padding: 28px;
+    background: var(--bd-light);
+    border: 1px solid var(--bd-line);
+    min-width: 0;
+    height: 100%;
+}
+.bosi-drill-page .bd-voltage-card.bd-featured {
+    background: var(--bd-black);
+    border-color: var(--bd-black);
+}
+.bosi-drill-page .bd-voltage-card.bd-featured,
+.bosi-drill-page .bd-voltage-card.bd-featured * {
+    color: #fff !important;
+}
+.bosi-drill-page .bd-voltage-card h3 {
+    font-size: 25px;
+    margin-bottom: 14px;
+}
+.bosi-drill-page .bd-voltage-card .bd-torque {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 7px 13px;
+    background: var(--bd-yellow);
+    color: #171717 !important;
+    font-size: 19px;
+    font-weight: 800;
+}
+.bosi-drill-page .bd-voltage-card p {
+    margin-bottom: 0;
+}
+.bosi-drill-page .bd-voltage-card .bd-small {
+    margin-top: 13px;
+    font-size: 13px;
+    color: var(--bd-muted);
+}
+.bosi-drill-page .bd-voltage-card.bd-featured .bd-small {
+    color: #d5d5d5 !important;
+}
+.bosi-drill-page .bd-feature-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+.bosi-drill-page .bd-feature-item {
+    min-width: 0;
+    height: 100%;
+    padding: 23px 21px;
+    border-top: 4px solid var(--bd-yellow);
+    background: #f4f4f1;
+    color: #292929 !important;
+}
+.bosi-drill-page .bd-feature-item h3 {
+    font-size: 18px;
+    color: #171717 !important;
+    margin-bottom: 9px;
+}
+.bosi-drill-page .bd-feature-item p {
+    color: #555 !important;
+    font-size: 14px;
+    margin: 0;
+}
+.bosi-drill-page .bd-application {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+.bosi-drill-page .bd-application-item {
+    display: flex;
+    gap: 17px;
+    align-items: flex-start;
+    padding: 22px;
+    background: #fff;
+    border: 1px solid var(--bd-line);
+    min-width: 0;
+    height: 100%;
+}
+.bosi-drill-page .bd-application-num {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bd-yellow);
+    color: #171717 !important;
+    font-size: 17px;
+    font-weight: 800;
+}
+.bosi-drill-page .bd-application-item h3 {
+    color: #171717 !important;
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+.bosi-drill-page .bd-application-item p {
+    color: #5c5c5c !important;
+    font-size: 14px;
+    margin: 0;
+}
+.bosi-drill-page .bd-buying {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    background: #f2f2ee;
+}
+.bosi-drill-page .bd-buying-title {
+    padding: 34px;
+    background: var(--bd-yellow);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.bosi-drill-page .bd-buying-title h2 {
+    color: #171717 !important;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+.bosi-drill-page .bd-buying-title p {
+    color: #292929 !important;
+    margin: 0;
+}
+.bosi-drill-page .bd-buying-content {
+    padding: 32px;
+}
+.bosi-drill-page .bd-buying-content,
+.bosi-drill-page .bd-buying-content * {
+    color: #292929 !important;
+}
+.bosi-drill-page .bd-buying-content p:last-child {
+    margin-bottom: 0;
+}
+.bosi-drill-page .bd-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+.bosi-drill-page .bd-gallery figure {
+    margin: 0;
+    padding: 12px;
+    background: #f2f2ef;
+    min-width: 0;
+}
+.bosi-drill-page .bd-gallery img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    background: #fff;
+}
+.bosi-drill-page .bd-gallery figcaption {
+    padding: 12px 5px 2px;
+    color: #292929 !important;
+    font-size: 14px;
+    font-weight: 700;
+}
+.bosi-drill-page .bd-faq {
+    border-top: 1px solid var(--bd-line);
+}
+.bosi-drill-page .bd-faq details {
+    border-bottom: 1px solid var(--bd-line);
+    padding: 18px 4px;
+}
+.bosi-drill-page .bd-faq summary {
+    position: relative;
+    padding-right: 34px;
+    color: #171717 !important;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    list-style: none;
+}
+.bosi-drill-page .bd-faq summary::-webkit-details-marker {
+    display: none;
+}
+.bosi-drill-page .bd-faq summary:after {
+    content: "+";
+    position: absolute;
+    right: 4px;
+    top: -5px;
+    color: #171717;
+    font-size: 25px;
+    font-weight: 400;
+}
+.bosi-drill-page .bd-faq details[open] summary:after {
+    content: "−";
+}
+.bosi-drill-page .bd-faq details p {
+    color: #555 !important;
+    margin: 13px 34px 0 0;
+    font-size: 15px;
+}
+.bosi-drill-page .bd-cta {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 25px;
+    padding: 35px 38px;
+    background: var(--bd-black);
+}
+.bosi-drill-page .bd-cta,
+.bosi-drill-page .bd-cta * {
+    color: #fff !important;
+}
+.bosi-drill-page .bd-cta h2 {
+    font-size: 26px;
+    margin-bottom: 9px;
+}
+.bosi-drill-page .bd-cta p {
+    color: #dedede !important;
+    margin: 0;
+}
+.bosi-drill-page .bd-cta-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 175px;
+    padding: 14px 23px;
+    background: var(--bd-yellow);
+    color: #171717 !important;
+    font-size: 15px;
+    font-weight: 800;
+    text-align: center;
+    transition: background .2s ease;
+}
+.bosi-drill-page .bd-cta-button:hover {
+    background: #ffd943;
+    color: #171717 !important;
+}
+.bosi-drill-page .bd-text-link {
+    color: #171717 !important;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: var(--bd-yellow);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+.bosi-drill-page .bd-intro-copy .bd-text-link,
+.bosi-drill-page .bd-cta .bd-text-link {
+    color: #fff !important;
+    text-decoration-color: var(--bd-yellow);
+}
+.bosi-drill-page .bd-related-copy {
+    padding: 22px 24px;
+    background: #f5f5f2;
+    border-left: 4px solid var(--bd-yellow);
+    color: #292929 !important;
+}
+.bosi-drill-page .bd-related-copy p {
+    margin: 0;
+}
+@media (max-width: 768px) {
+    .bosi-drill-page .bd-intro {
+        grid-template-columns: 1fr;
+    }
+    .bosi-drill-page .bd-intro-copy {
+        padding: 30px 23px;
+    }
+    .bosi-drill-page .bd-intro-image {
+        min-height: 260px;
+    }
+    .bosi-drill-page .bd-dual-panel,
+    .bosi-drill-page .bd-buying {
+        grid-template-columns: 1fr;
+    }
+    .bosi-drill-page .bd-feature-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .bosi-drill-page .bd-spec-table th,
+    .bosi-drill-page .bd-spec-table td {
+        padding: 12px 10px;
+        font-size: 13px;
+    }
+    .bosi-drill-page .bd-cta {
+        grid-template-columns: 1fr;
+        padding: 28px 23px;
+    }
+    .bosi-drill-page .bd-cta-button {
+        width: 100%;
+    }
+}
+@media (max-width: 520px) {
+    .bosi-drill-page .bd-feature-list,
+    .bosi-drill-page .bd-application,
+    .bosi-drill-page .bd-gallery {
+        grid-template-columns: 1fr;
+    }
+    .bosi-drill-page .bd-spec-top {
+        grid-template-columns: 1fr;
+    }
+    .bosi-drill-page .bd-spec-model {
+        border-right: 0;
+        border-bottom: 1px solid #444;
+    }
+    .bosi-drill-page .bd-spec-model:last-child {
+        border-bottom: 0;
+    }
+    .bosi-drill-page .bd-heading h2 {
+        font-size: 24px;
+    }
+    .bosi-drill-page .bd-gallery img {
+        height: 220px;
+    }
+}
+.bosi-drill-page .bd-intro .bd-intro-copy,
+.bosi-drill-page .bd-intro .bd-intro-copy p,
+.bosi-drill-page .bd-intro .bd-intro-copy h2,
+.bosi-drill-page .bd-intro .bd-intro-copy h3,
+.bosi-drill-page .bd-intro .bd-intro-copy strong,
+.bosi-drill-page .bd-intro .bd-intro-copy span,
+.bosi-drill-page .bd-intro .bd-intro-copy a {
+    color: #ffffff !important;
+}
+.bosi-drill-page .bd-spec-top .bd-spec-model,
+.bosi-drill-page .bd-spec-top .bd-spec-model span {
+    color: #ffffff !important;
+}
+.bosi-drill-page .bd-spec-top .bd-spec-model strong {
+    color: #f5c518 !important;
+}
+.bosi-drill-page .bd-spec-table th,
+.bosi-drill-page .bd-spec-table td,
+.bosi-drill-page .bd-spec-note,
+.bosi-drill-page .bd-spec-note strong {
+    color: #292929 !important;
+}
+.bosi-drill-page .bd-voltage-card:not(.bd-featured),
+.bosi-drill-page .bd-voltage-card:not(.bd-featured) h3,
+.bosi-drill-page .bd-voltage-card:not(.bd-featured) p {
+    color: #292929 !important;
+}
+.bosi-drill-page .bd-voltage-card.bd-featured,
+.bosi-drill-page .bd-voltage-card.bd-featured h3,
+.bosi-drill-page .bd-voltage-card.bd-featured p {
+    color: #ffffff !important;
+}
+.bosi-drill-page .bd-voltage-card.bd-featured .bd-torque,
+.bosi-drill-page .bd-voltage-card:not(.bd-featured) .bd-torque {
+    color: #171717 !important;
+    background-color: #f5c518 !important;
+}
+.bosi-drill-page .bd-feature-item,
+.bosi-drill-page .bd-feature-item h3,
+.bosi-drill-page .bd-feature-item p,
+.bosi-drill-page .bd-application-item,
+.bosi-drill-page .bd-application-item h3,
+.bosi-drill-page .bd-application-item p,
+.bosi-drill-page .bd-gallery figcaption,
+.bosi-drill-page .bd-related-copy,
+.bosi-drill-page .bd-related-copy p,
+.bosi-drill-page .bd-faq summary,
+.bosi-drill-page .bd-faq details p {
+    color: #292929 !important;
+}
+.bosi-drill-page .bd-application-num {
+    color: #171717 !important;
+    background-color: #f5c518 !important;
+}
+.bosi-drill-page .bd-buying-title,
+.bosi-drill-page .bd-buying-title h2,
+.bosi-drill-page .bd-buying-title p {
+    color: #171717 !important;
+}
+.bosi-drill-page .bd-buying-content,
+.bosi-drill-page .bd-buying-content p,
+.bosi-drill-page .bd-buying-content a {
+    color: #292929 !important;
+}
+.bosi-drill-page .bd-cta,
+.bosi-drill-page .bd-cta h2,
+.bosi-drill-page .bd-cta p {
+    color: #ffffff !important;
+}
+.bosi-drill-page .bd-cta .bd-cta-button,
+.bosi-drill-page .bd-cta .bd-cta-button:link,
+.bosi-drill-page .bd-cta .bd-cta-button:visited,
+.bosi-drill-page .bd-cta .bd-cta-button:hover,
+.bosi-drill-page .bd-cta .bd-cta-button:focus {
+    color: #171717 !important;
+    background-color: #f5c518 !important;
+}
+.bosi-drill-page .bd-intro,
+.bosi-drill-page .bd-spec-top,
+.bosi-drill-page .bd-voltage-card.bd-featured,
+.bosi-drill-page .bd-cta {
+    background-color: #151515 !important;
+}
+.bosi-drill-page .bd-feature-item,
+.bosi-drill-page .bd-application-item,
+.bosi-drill-page .bd-gallery figure,
+.bosi-drill-page .bd-related-copy,
+.bosi-drill-page .bd-voltage-card:not(.bd-featured) {
+    background-color: #f5f5f2 !important;
+}
+.bosi-drill-page .bd-spec-table th {
+    background-color: #f1f1ed !important;
+}
+.bosi-drill-page .bd-spec-table td {
+    background-color: #ffffff !important;
+}
+.bosi-drill-page .bd-spec-note {
+    background-color: #fff9df !important;
+}
+.bosi-drill-page .bd-buying-title {
+    background-color: #f5c518 !important;
+}
+.bosi-drill-page {
+    background: #000000 !important;
+    color: #ffffff !important;
+}
+.bosi-drill-page .bd-section,
+.bosi-drill-page .bd-heading,
+.bosi-drill-page .bd-heading h2,
+.bosi-drill-page .bd-heading p {
+    background: transparent !important;
+    color: #ffffff !important;
+}
+.bosi-drill-page .bd-spec-wrap,
+.bosi-drill-page .bd-voltage-card,
+.bosi-drill-page .bd-feature-item,
+.bosi-drill-page .bd-application-item,
+.bosi-drill-page .bd-gallery figure,
+.bosi-drill-page .bd-related-copy,
+.bosi-drill-page .bd-buying-content {
+    background: #1c1c1c !important;
+    border-color: #383838 !important;
+    color: #ffffff !important;
+}
+.bosi-drill-page .bd-spec-table th,
+.bosi-drill-page .bd-spec-table td {
+    background: #1c1c1c !important;
+    color: #ffffff !important;
+    border-color: #383838 !important;
+}
+.bosi-drill-page .bd-spec-note {
+    background: #292929 !important;
+    color: #ffffff !important;
+    border-color: #444444 !important;
+}
+.bosi-drill-page .bd-voltage-card.bd-featured,
+.bosi-drill-page .bd-intro,
+.bosi-drill-page .bd-spec-top,
+.bosi-drill-page .bd-cta {
+    background: #111111 !important;
+    color: #ffffff !important;
+}
+.bosi-drill-page .bd-feature-item h3,
+.bosi-drill-page .bd-feature-item p,
+.bosi-drill-page .bd-application-item h3,
+.bosi-drill-page .bd-application-item p,
+.bosi-drill-page .bd-gallery figcaption,
+.bosi-drill-page .bd-related-copy p,
+.bosi-drill-page .bd-buying-content p,
+.bosi-drill-page .bd-faq summary,
+.bosi-drill-page .bd-faq details p {
+    color: #ffffff !important;
+}
+.bosi-drill-page .bd-intro-copy,
+.bosi-drill-page .bd-intro-copy p,
+.bosi-drill-page .bd-cta h2,
+.bosi-drill-page .bd-cta p {
+    color: #ffffff !important;
+}
+.bosi-drill-page .bd-buying-title,
+.bosi-drill-page .bd-voltage-card .bd-torque,
+.bosi-drill-page .bd-application-num,
+.bosi-drill-page .bd-cta-button {
+    background: #f5c518 !important;
+    color: #111111 !important;
+}
+.bosi-drill-page .bd-buying-title h2,
+.bosi-drill-page .bd-buying-title p {
+    color: #111111 !important;
+}
+.bosi-drill-page .bd-spec-model strong {
+    color: #f5c518 !important;
+}
+.bosi-drill-page .bd-text-link,
+.bosi-drill-page .bd-intro-copy .bd-text-link {
+    color: #f5c518 !important;
+    text-decoration-color: #f5c518 !important;
+}
+.bosi-drill-page .bd-faq {
+    border-color: #383838 !important;
+}
+.bosi-drill-page .bd-faq details {
+    border-color: #383838 !important;
+}
+.bosi-drill-page .bd-gallery img {
+    background: #222222 !important;
+}
+.bosi-drill-page .bd-cta-button:hover {
+    background: #ffda43 !important;
+    color: #111111 !important;
+}

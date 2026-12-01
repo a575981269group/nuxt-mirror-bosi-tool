@@ -1,0 +1,132 @@
+
+.bosi-csaw{--y:#f5c518;--black:#111;--dark:#202020;--gray:#666;--pale:#f3f3f3;width:100%;max-width:100%;margin:0 auto;color:#252525;font-family:Arial,Helvetica,sans-serif;line-height:1.7;overflow:hidden;box-sizing:border-box}
+.bosi-csaw *{box-sizing:border-box}
+.bosi-csaw img{display:block;max-width:100%;height:auto}
+.bosi-csaw p{margin:0 0 15px}
+.bosi-csaw h1,.bosi-csaw h2,.bosi-csaw h3{margin:0;line-height:1.25}
+.bosi-csaw a{color:inherit;text-decoration:none}
+.bosi-csaw .cs-intro{display:grid;grid-template-columns:1fr 1fr;background:var(--black);color:#fff;min-height:450px}
+.bosi-csaw .cs-intro-copy{padding:48px 7%;display:flex;flex-direction:column;justify-content:center}
+.bosi-csaw .cs-intro-copy p{color:#eee;font-size:15px}
+.bosi-csaw .cs-intro-copy p:first-child{font-size:17px;line-height:1.8}
+.bosi-csaw .cs-intro-copy h1{font-size:clamp(28px,3.5vw,43px);color:#fff;margin:0 0 22px}
+.bosi-csaw .cs-intro-image{background:#fff;display:flex;align-items:center;justify-content:center;padding:24px;min-width:0}
+.bosi-csaw .cs-intro-image img{width:100%;max-height:440px;object-fit:contain}
+.bosi-csaw .cs-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+.bosi-csaw .cs-btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;background:var(--y);border:2px solid var(--y);color:#151515!important;font-size:14px;font-weight:700;transition:.2s}
+.bosi-csaw .cs-btn:hover{background:#fff;border-color:#fff;color:#111!important}
+.bosi-csaw .cs-btn-dark{background:transparent;border-color:#aaa;color:#fff!important}
+.bosi-csaw .cs-btn-dark:hover{background:var(--y);border-color:var(--y);color:#111!important}
+.bosi-csaw .cs-measure{display:grid;grid-template-columns:1.15fr .85fr;background:var(--y);color:#171717}
+.bosi-csaw .cs-measure-main{padding:32px 6%;border-right:1px solid rgba(0,0,0,.2)}
+.bosi-csaw .cs-measure-main span{display:block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px}
+.bosi-csaw .cs-measure-main strong{display:block;font-size:clamp(48px,7vw,76px);line-height:1.05;margin:5px 0}
+.bosi-csaw .cs-measure-main p{margin:0;font-size:14px;font-weight:700}
+.bosi-csaw .cs-measure-side{display:grid;grid-template-columns:1fr 1fr}
+.bosi-csaw .cs-measure-side div{padding:25px 20px;display:flex;flex-direction:column;justify-content:center;border-right:1px solid rgba(0,0,0,.2)}
+.bosi-csaw .cs-measure-side div:last-child{border-right:0}
+.bosi-csaw .cs-measure-side strong{font-size:27px;line-height:1.2}
+.bosi-csaw .cs-measure-side span{font-size:12px;font-weight:700;margin-top:5px}
+.bosi-csaw .cs-section{padding:55px 5%}
+.bosi-csaw .cs-heading{margin-bottom:28px;max-width:780px}
+.bosi-csaw .cs-heading h2{font-size:clamp(25px,3vw,34px);color:#171717;margin-bottom:10px}
+.bosi-csaw .cs-heading p{font-size:14px;color:#666;margin:0}
+.bosi-csaw .cs-cut-layout{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.bosi-csaw .cs-cut-visual{background:#171717;padding:32px;color:#fff;min-height:290px;display:flex;flex-direction:column;justify-content:space-between}
+.bosi-csaw .cs-cut-visual h3{font-size:23px;color:#fff;margin-bottom:12px}
+.bosi-csaw .cs-cut-visual p{font-size:14px;color:#e6e6e6}
+.bosi-csaw .cs-cut-visual strong{font-size:clamp(42px,6vw,65px);line-height:1;color:var(--y)}
+.bosi-csaw .cs-cut-details{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bosi-csaw .cs-detail{background:#f1f1f1;padding:20px 18px;border-left:4px solid var(--y);min-width:0}
+.bosi-csaw .cs-detail h3{font-size:16px;color:#202020;margin-bottom:8px}
+.bosi-csaw .cs-detail p{font-size:13px;color:#555;margin:0}
+.bosi-csaw .cs-angle{background:#171717;padding:52px 5%;color:#fff}
+.bosi-csaw .cs-angle h2{font-size:clamp(25px,3vw,34px);color:#fff;margin-bottom:12px}
+.bosi-csaw .cs-angle>p{color:#ddd;max-width:760px;font-size:14px}
+.bosi-csaw .cs-angle-content{display:grid;grid-template-columns:.85fr 1.15fr;gap:30px;align-items:center;margin-top:28px}
+.bosi-csaw .cs-angle-number{background:var(--y);color:#171717;padding:30px;text-align:center}
+.bosi-csaw .cs-angle-number strong{font-size:clamp(55px,8vw,88px);line-height:1;display:block}
+.bosi-csaw .cs-angle-number span{font-size:13px;font-weight:700;display:block;margin-top:10px}
+.bosi-csaw .cs-angle-copy h3{font-size:21px;color:#fff;margin-bottom:12px}
+.bosi-csaw .cs-angle-copy p{font-size:14px;color:#e2e2e2}
+.bosi-csaw .cs-angle-copy p:last-child{margin-bottom:0}
+.bosi-csaw .cs-apps{background:#f2f2f2;padding:55px 5%}
+.bosi-csaw .cs-app-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.bosi-csaw .cs-app{background:#fff;padding:23px 21px;min-height:170px;border-top:4px solid var(--y)}
+.bosi-csaw .cs-app .cs-app-no{font-size:12px;color:#8a6b00;font-weight:700;letter-spacing:1px}
+.bosi-csaw .cs-app h3{font-size:17px;color:#202020;margin:8px 0}
+.bosi-csaw .cs-app p{font-size:13px;color:#555;margin:0}
+.bosi-csaw .cs-spec{padding:55px 5%;background:#fff}
+.bosi-csaw .cs-spec-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:28px;align-items:start}
+.bosi-csaw .cs-spec-aside{background:#171717;padding:27px;color:#fff;position:relative}
+.bosi-csaw .cs-spec-aside:after{content:"";display:block;width:48px;height:5px;background:var(--y);margin-top:20px}
+.bosi-csaw .cs-spec-aside h2{font-size:25px;color:#fff;margin-bottom:13px}
+.bosi-csaw .cs-spec-aside p{font-size:14px;color:#e3e3e3}
+.bosi-csaw .cs-spec-aside strong{color:var(--y)}
+.bosi-csaw .cs-table-wrap{width:100%;overflow-x:auto}
+.bosi-csaw .cs-table{width:100%;border-collapse:collapse;min-width:420px;background:#fff;color:#222}
+.bosi-csaw .cs-table th{background:var(--y);color:#171717;text-align:left;padding:13px 15px;font-size:13px}
+.bosi-csaw .cs-table td{padding:12px 15px;border-bottom:1px solid #e5e5e5;font-size:14px;color:#333}
+.bosi-csaw .cs-table tr:nth-child(even) td{background:#f5f5f5}
+.bosi-csaw .cs-table td:first-child{font-weight:700;width:48%}
+.bosi-csaw .cs-spec-foot{font-size:12px;color:#777;margin-top:12px}
+.bosi-csaw .cs-kit{background:var(--y);padding:35px 5%;display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}
+.bosi-csaw .cs-kit h2{font-size:26px;color:#171717;margin-bottom:8px}
+.bosi-csaw .cs-kit p{font-size:14px;color:#28220d;margin:0}
+.bosi-csaw .cs-kit-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.bosi-csaw .cs-kit-list div{background:#171717;color:#fff;padding:17px 12px;text-align:center;font-size:13px;font-weight:700}
+.bosi-csaw .cs-kit-list strong{display:block;color:var(--y);font-size:18px;margin-bottom:3px}
+.bosi-csaw .cs-buyer{padding:55px 5%;background:#fff}
+.bosi-csaw .cs-buyer-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.bosi-csaw .cs-buyer-panel{background:#f2f2f2;padding:26px;border-left:5px solid var(--y)}
+.bosi-csaw .cs-buyer-panel h3{font-size:19px;color:#202020;margin-bottom:12px}
+.bosi-csaw .cs-buyer-panel p{font-size:14px;color:#555}
+.bosi-csaw .cs-buyer-panel p:last-child{margin-bottom:0}
+.bosi-csaw .cs-link{color:#715600!important;text-decoration:underline!important;text-underline-offset:3px;font-weight:700}
+.bosi-csaw .cs-link:hover{color:#111!important}
+.bosi-csaw .cs-gallery{padding:48px 5%;background:#f2f2f2}
+.bosi-csaw .cs-gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.bosi-csaw .cs-gallery figure{margin:0;background:#fff;padding:12px}
+.bosi-csaw .cs-gallery img{width:100%;height:auto;object-fit:contain}
+.bosi-csaw .cs-gallery figcaption{font-size:13px;color:#444;padding:10px 3px 2px}
+.bosi-csaw .cs-company{padding:48px 5%;background:#171717;color:#fff;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.bosi-csaw .cs-company h2{font-size:27px;color:#fff;margin-bottom:13px}
+.bosi-csaw .cs-company p{font-size:14px;color:#e2e2e2}
+.bosi-csaw .cs-company-facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bosi-csaw .cs-company-facts div{background:#252525;padding:16px;color:#fff;font-size:13px;border-bottom:3px solid var(--y)}
+.bosi-csaw .cs-company-facts strong{display:block;color:var(--y);font-size:20px;margin-bottom:3px}
+.bosi-csaw .cs-faq{padding:55px 5%;background:#fff}
+.bosi-csaw .cs-faq h2{font-size:30px;color:#171717;margin-bottom:24px}
+.bosi-csaw .cs-faq-item{padding:18px 0;border-bottom:1px solid #ddd}
+.bosi-csaw .cs-faq-item h3{font-size:17px;color:#202020;margin-bottom:8px}
+.bosi-csaw .cs-faq-item p{font-size:14px;color:#555;margin:0}
+.bosi-csaw .cs-cta{padding:34px 5%;background:var(--y);display:flex;align-items:center;justify-content:space-between;gap:25px}
+.bosi-csaw .cs-cta h2{font-size:26px;color:#171717;margin-bottom:7px}
+.bosi-csaw .cs-cta p{font-size:14px;color:#28220d;margin:0}
+.bosi-csaw .cs-cta .cs-btn{background:#171717;color:#fff!important;border-color:#171717;white-space:nowrap}
+.bosi-csaw .cs-cta .cs-btn:hover{background:#fff;color:#171717!important;border-color:#fff}
+@media(max-width:900px){
+.bosi-csaw .cs-intro,.bosi-csaw .cs-cut-layout,.bosi-csaw .cs-spec-grid,.bosi-csaw .cs-company{grid-template-columns:1fr}
+.bosi-csaw .cs-intro-image{min-height:300px}
+.bosi-csaw .cs-intro-image img{max-height:380px}
+.bosi-csaw .cs-spec-aside{max-width:none}
+}
+@media(max-width:620px){
+.bosi-csaw .cs-intro-copy{padding:32px 19px}
+.bosi-csaw .cs-intro-image{padding:18px;min-height:240px}
+.bosi-csaw .cs-measure{grid-template-columns:1fr}
+.bosi-csaw .cs-measure-main{border-right:0;border-bottom:1px solid rgba(0,0,0,.2);padding:25px 20px}
+.bosi-csaw .cs-measure-side div{padding:20px 14px}
+.bosi-csaw .cs-measure-side strong{font-size:23px}
+.bosi-csaw .cs-section,.bosi-csaw .cs-apps,.bosi-csaw .cs-spec,.bosi-csaw .cs-buyer,.bosi-csaw .cs-faq,.bosi-csaw .cs-gallery{padding:36px 18px}
+.bosi-csaw .cs-angle{padding:36px 18px}
+.bosi-csaw .cs-angle-content,.bosi-csaw .cs-kit,.bosi-csaw .cs-buyer-grid,.bosi-csaw .cs-gallery-grid{grid-template-columns:1fr}
+.bosi-csaw .cs-app-grid{grid-template-columns:1fr 1fr;gap:9px}
+.bosi-csaw .cs-app{padding:16px 13px;min-height:unset}
+.bosi-csaw .cs-cut-details{gap:9px}
+.bosi-csaw .cs-detail{padding:16px 13px}
+.bosi-csaw .cs-kit{padding:30px 18px}
+.bosi-csaw .cs-company{padding:36px 18px}
+.bosi-csaw .cs-cta{padding:28px 18px;display:block}
+.bosi-csaw .cs-cta .cs-btn{margin-top:17px}
+}

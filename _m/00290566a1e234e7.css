@@ -1,0 +1,835 @@
+
+.bosi-wrench-page {
+    --bw-yellow: #f5c518;
+    --bw-black: #151515;
+    --bw-dark: #202020;
+    --bw-panel: #292929;
+    --bw-white: #ffffff;
+    --bw-text: #252525;
+    --bw-muted: #666666;
+    --bw-line: #dededb;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 28px;
+    box-sizing: border-box;
+    background: #151515 !important;
+    color: #ffffff !important;
+    font-size: 15px;
+    line-height: 1.75;
+    overflow: hidden;
+    border-radius: 12px;
+}
+.bosi-wrench-page *,
+.bosi-wrench-page *::before,
+.bosi-wrench-page *::after {
+    box-sizing: border-box;
+}
+.bosi-wrench-page p {
+    margin: 0 0 16px;
+}
+.bosi-wrench-page a {
+    text-decoration: none;
+}
+.bosi-wrench-page .bw-opening {
+    padding: 18px 8px 30px;
+    max-width: 1100px;
+}
+.bosi-wrench-page .bw-opening p {
+    color: #eeeeee !important;
+    margin: 0 0 14px;
+    line-height: 1.85;
+}
+.bosi-wrench-page .bw-opening p:last-child {
+    margin-bottom: 0;
+}
+.bosi-wrench-page .bw-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(230px, .75fr);
+    background: #252525 !important;
+    border: 1px solid #454545;
+    border-radius: 14px;
+    overflow: hidden;
+    margin: 8px 0 58px;
+}
+.bosi-wrench-page .bw-hero-copy {
+    padding: 48px 42px;
+    align-self: center;
+    background: #252525 !important;
+    color: #ffffff !important;
+}
+.bosi-wrench-page .bw-eyebrow {
+    display: inline-block;
+    padding: 7px 14px;
+    margin-bottom: 20px;
+    background: #f5c518 !important;
+    color: #171717 !important;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+.bosi-wrench-page .bw-hero h2 {
+    color: #ffffff !important;
+    font-size: clamp(28px, 4vw, 43px);
+    line-height: 1.2;
+    font-weight: 800;
+    margin: 0 0 20px;
+}
+.bosi-wrench-page .bw-hero p {
+    color: #e5e5e5 !important;
+    max-width: 620px;
+    margin-bottom: 24px;
+}
+.bosi-wrench-page .bw-hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+.bosi-wrench-page .bw-hero-tags span {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid #666666;
+    border-radius: 30px;
+    color: #ffffff !important;
+    font-size: 12px;
+    line-height: 1.5;
+}
+.bosi-wrench-page .bw-hero-stat {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 310px;
+    padding: 35px 20px;
+    text-align: center;
+    background: #f5c518 !important;
+    color: #171717 !important;
+}
+.bosi-wrench-page .bw-hero-stat strong {
+    color: #171717 !important;
+    font-size: clamp(65px, 8vw, 100px);
+    line-height: 1;
+    font-weight: 900;
+    letter-spacing: -5px;
+}
+.bosi-wrench-page .bw-hero-stat span {
+    color: #171717 !important;
+    font-size: 17px;
+    font-weight: 800;
+    margin-top: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.bosi-wrench-page .bw-hero-stat small {
+    color: #38300e !important;
+    font-size: 13px;
+    margin-top: 9px;
+}
+.bosi-wrench-page .bw-section {
+    margin: 0 0 62px;
+}
+.bosi-wrench-page .bw-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 0 0 17px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #555555;
+}
+.bosi-wrench-page .bw-section-number {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    background: #f5c518 !important;
+    color: #171717 !important;
+    font-size: 19px;
+    font-weight: 900;
+    border-radius: 5px;
+}
+.bosi-wrench-page .bw-section-heading h2 {
+    color: #ffffff !important;
+    font-size: clamp(23px, 3vw, 31px);
+    line-height: 1.3;
+    font-weight: 800;
+    margin: 0;
+}
+.bosi-wrench-page .bw-section-intro {
+    max-width: 920px;
+    color: #d4d4d4 !important;
+    margin-bottom: 24px;
+}
+.bosi-wrench-page .bw-model-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+.bosi-wrench-page .bw-model {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #ffffff !important;
+    border: 1px solid #e2e2e2;
+    border-radius: 10px;
+}
+.bosi-wrench-page .bw-model-top {
+    position: relative;
+    min-height: 140px;
+    padding: 25px 26px;
+    background: #f5c518 !important;
+    color: #171717 !important;
+}
+.bosi-wrench-page .bw-model-top:after {
+    content: "";
+    position: absolute;
+    right: 25px;
+    bottom: 0;
+    width: 48px;
+    height: 5px;
+    background: #151515 !important;
+}
+.bosi-wrench-page .bw-model-top small {
+    display: block;
+    color: #443600 !important;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+}
+.bosi-wrench-page .bw-model-top h3 {
+    color: #171717 !important;
+    font-size: 22px;
+    line-height: 1.35;
+    margin: 11px 0 0;
+    font-weight: 800;
+}
+.bosi-wrench-page .bw-model-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 24px 25px 26px;
+    background: #ffffff !important;
+    color: #252525 !important;
+}
+.bosi-wrench-page .bw-model-body p {
+    min-height: 76px;
+    color: #555555 !important;
+}
+.bosi-wrench-page .bw-model-spec {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 18px 0;
+}
+.bosi-wrench-page .bw-model-spec div {
+    min-width: 0;
+    padding: 13px;
+    background: #f3f3f0 !important;
+    border-radius: 6px;
+}
+.bosi-wrench-page .bw-model-spec strong {
+    display: block;
+    color: #171717 !important;
+    font-size: 17px;
+    line-height: 1.4;
+}
+.bosi-wrench-page .bw-model-spec span {
+    display: block;
+    color: #686868 !important;
+    font-size: 12px;
+}
+.bosi-wrench-page .bw-model-label {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 8px 12px;
+    background: #fff1ad !important;
+    color: #332900 !important;
+    font-size: 12px;
+    font-weight: 800;
+    border-radius: 4px;
+}
+.bosi-wrench-page .bw-model-list {
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+}
+.bosi-wrench-page .bw-model-list li {
+    position: relative;
+    padding: 9px 0 9px 23px;
+    border-bottom: 1px solid #eeeeeb;
+    color: #333333 !important;
+    font-size: 14px;
+}
+.bosi-wrench-page .bw-model-list li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #927000 !important;
+    font-weight: 900;
+}
+.bosi-wrench-page .bw-principle {
+    display: grid;
+    grid-template-columns: minmax(210px, .7fr) minmax(0, 2fr);
+    gap: 20px;
+    align-items: stretch;
+}
+.bosi-wrench-page .bw-principle-side {
+    padding: 30px 25px;
+    background: #f5c518 !important;
+    border-radius: 9px;
+    color: #171717 !important;
+}
+.bosi-wrench-page .bw-principle-side strong {
+    display: block;
+    color: #171717 !important;
+    font-size: 29px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+.bosi-wrench-page .bw-principle-side p {
+    color: #3e350e !important;
+    font-size: 14px;
+    margin: 0;
+}
+.bosi-wrench-page .bw-steps {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+.bosi-wrench-page .bw-step {
+    min-width: 0;
+    padding: 21px;
+    background: #ffffff !important;
+    border: 1px solid #e2e2df;
+    border-radius: 8px;
+}
+.bosi-wrench-page .bw-step b {
+    display: block;
+    color: #9b7900 !important;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+.bosi-wrench-page .bw-step h3 {
+    color: #202020 !important;
+    font-size: 17px;
+    line-height: 1.4;
+    margin: 0 0 8px;
+}
+.bosi-wrench-page .bw-step p {
+    color: #626262 !important;
+    font-size: 14px;
+    margin: 0;
+}
+.bosi-wrench-page .bw-drive-note {
+    margin-top: 20px;
+    padding: 19px 22px;
+    background: #292929 !important;
+    border-left: 5px solid #f5c518;
+    color: #eeeeee !important;
+}
+.bosi-wrench-page .bw-drive-note strong {
+    color: #f5c518 !important;
+}
+.bosi-wrench-page .bw-spec-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #4b4b4b;
+    border-radius: 8px;
+    background: #ffffff !important;
+}
+.bosi-wrench-page .bw-spec-table {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: collapse;
+    background: #ffffff !important;
+}
+.bosi-wrench-page .bw-spec-table th {
+    padding: 16px 17px;
+    background: #f5c518 !important;
+    color: #171717 !important;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 800;
+}
+.bosi-wrench-page .bw-spec-table th:first-child {
+    background: #252525 !important;
+    color: #f5c518 !important;
+}
+.bosi-wrench-page .bw-spec-table td {
+    padding: 14px 17px;
+    border-bottom: 1px solid #e9e9e6;
+    background: #ffffff !important;
+    color: #444444 !important;
+    vertical-align: top;
+    font-size: 14px;
+}
+.bosi-wrench-page .bw-spec-table tr:nth-child(even) td {
+    background: #f5f5f2 !important;
+}
+.bosi-wrench-page .bw-spec-table tr:last-child td {
+    border-bottom: 0;
+}
+.bosi-wrench-page .bw-spec-table td:first-child {
+    width: 24%;
+    color: #202020 !important;
+    font-weight: 800;
+}
+.bosi-wrench-page .bw-spec-table td:nth-child(2),
+.bosi-wrench-page .bw-spec-table td:nth-child(3) {
+    width: 38%;
+}
+.bosi-wrench-page .bw-yellow-band {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 22px;
+    padding: 27px 30px;
+    background: #f5c518 !important;
+    border-radius: 8px;
+}
+.bosi-wrench-page .bw-yellow-band div {
+    min-width: 0;
+    padding-right: 12px;
+    border-right: 1px solid rgba(0,0,0,.2);
+}
+.bosi-wrench-page .bw-yellow-band div:last-child {
+    border-right: 0;
+}
+.bosi-wrench-page .bw-yellow-band strong {
+    display: block;
+    color: #171717 !important;
+    font-size: 24px;
+    line-height: 1.25;
+    font-weight: 900;
+}
+.bosi-wrench-page .bw-yellow-band span {
+    display: block;
+    color: #39310e !important;
+    font-size: 12px;
+    margin-top: 5px;
+}
+.bosi-wrench-page .bw-application-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    align-items: stretch;
+}
+.bosi-wrench-page .bw-application {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 205px;
+    height: 100%;
+    padding: 26px 23px 31px;
+    overflow: hidden;
+    background: #292929 !important;
+    border: 1px solid #454545;
+    border-radius: 9px;
+}
+.bosi-wrench-page .bw-application:after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 23px;
+    width: 62px;
+    height: 5px;
+    background: #f5c518 !important;
+}
+.bosi-wrench-page .bw-application span {
+    color: #f5c518 !important;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+.bosi-wrench-page .bw-application h3 {
+    color: #ffffff !important;
+    font-size: 20px;
+    line-height: 1.35;
+    margin: 13px 0 9px;
+}
+.bosi-wrench-page .bw-application p {
+    color: #d2d2d2 !important;
+    font-size: 14px;
+    margin: 0;
+}
+.bosi-wrench-page .bw-selection {
+    padding: 30px;
+    background: #f5c518 !important;
+    border-radius: 10px;
+    color: #171717 !important;
+}
+.bosi-wrench-page .bw-selection h3 {
+    color: #171717 !important;
+    font-size: 21px;
+    margin: 0 0 10px;
+}
+.bosi-wrench-page .bw-selection > p {
+    color: #39310e !important;
+}
+.bosi-wrench-page .bw-selection-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+.bosi-wrench-page .bw-selection-item {
+    min-width: 0;
+    height: 100%;
+    padding: 21px;
+    background: #ffffff !important;
+    border: 1px solid #e1e1dc;
+    border-radius: 7px;
+}
+.bosi-wrench-page .bw-selection-item strong {
+    display: block;
+    color: #202020 !important;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+.bosi-wrench-page .bw-selection-item p {
+    color: #555555 !important;
+    font-size: 14px;
+    margin: 0;
+}
+.bosi-wrench-page .bw-guide {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+.bosi-wrench-page .bw-guide-card {
+    min-width: 0;
+    height: 100%;
+    padding: 23px;
+    background: #ffffff !important;
+    border: 1px solid #e2e2df;
+    border-radius: 8px;
+}
+.bosi-wrench-page .bw-guide-card h3 {
+    color: #202020 !important;
+    font-size: 17px;
+    line-height: 1.4;
+    margin: 0 0 10px;
+    padding-left: 13px;
+    border-left: 4px solid #f5c518;
+}
+.bosi-wrench-page .bw-guide-card p {
+    color: #5b5b5b !important;
+    font-size: 14px;
+    margin: 0;
+}
+.bosi-wrench-page .bw-faq {
+    border-top: 1px solid #555555;
+}
+.bosi-wrench-page .bw-faq-item {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 15px;
+    padding: 20px 0;
+    border-bottom: 1px solid #555555;
+}
+.bosi-wrench-page .bw-faq-q {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 38px;
+    height: 38px;
+    background: #f5c518 !important;
+    color: #171717 !important;
+    font-weight: 900;
+    border-radius: 50%;
+}
+.bosi-wrench-page .bw-faq-item h3 {
+    color: #ffffff !important;
+    font-size: 17px;
+    line-height: 1.45;
+    margin: 0 0 7px;
+}
+.bosi-wrench-page .bw-faq-item p {
+    color: #d0d0d0 !important;
+    font-size: 14px;
+    margin: 0;
+}
+.bosi-wrench-page .bw-links {
+    color: #d5d5d5 !important;
+    font-size: 14px;
+    margin-top: 22px;
+}
+.bosi-wrench-page .bw-links a,
+.bosi-wrench-page p a {
+    color: #9b7900 !important;
+    font-weight: 800;
+    border-bottom: 1px solid #d4b33c;
+}
+.bosi-wrench-page .bw-opening a,
+.bosi-wrench-page .bw-hero a,
+.bosi-wrench-page .bw-cta a {
+    border-bottom: 0;
+}
+.bosi-wrench-page .bw-cta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin: 0 0 20px;
+    padding: 39px 36px;
+    background: #292929 !important;
+    border: 1px solid #555555;
+    border-left: 6px solid #f5c518;
+    border-radius: 10px;
+    color: #ffffff !important;
+}
+.bosi-wrench-page .bw-cta > div {
+    min-width: 0;
+}
+.bosi-wrench-page .bw-cta h2 {
+    color: #ffffff !important;
+    font-size: clamp(23px, 3vw, 31px);
+    line-height: 1.3;
+    margin: 0 0 10px;
+}
+.bosi-wrench-page .bw-cta p {
+    color: #d7d7d7 !important;
+    margin: 0;
+    max-width: 720px;
+}
+.bosi-wrench-page .bw-cta a {
+    display: inline-block;
+    flex: 0 0 auto;
+    padding: 13px 25px;
+    background: #f5c518 !important;
+    color: #171717 !important;
+    font-weight: 900;
+    border: 2px solid #f5c518;
+    border-radius: 4px;
+    transition: background-color .2s ease, color .2s ease;
+}
+.bosi-wrench-page .bw-cta a:hover {
+    background: #ffffff !important;
+    color: #151515 !important;
+    border-color: #ffffff;
+}
+.bosi-wrench-page .bw-hero *,
+.bosi-wrench-page .bw-application *,
+.bosi-wrench-page .bw-cta * {
+    text-shadow: none !important;
+}
+.bosi-wrench-page .bw-hero-copy,
+.bosi-wrench-page .bw-hero-copy h2,
+.bosi-wrench-page .bw-hero-copy p,
+.bosi-wrench-page .bw-hero-copy span,
+.bosi-wrench-page .bw-application,
+.bosi-wrench-page .bw-application h3,
+.bosi-wrench-page .bw-application p,
+.bosi-wrench-page .bw-application span,
+.bosi-wrench-page .bw-cta,
+.bosi-wrench-page .bw-cta h2,
+.bosi-wrench-page .bw-cta p {
+    color: #ffffff !important;
+}
+.bosi-wrench-page .bw-hero-stat,
+.bosi-wrench-page .bw-hero-stat strong,
+.bosi-wrench-page .bw-hero-stat span,
+.bosi-wrench-page .bw-hero-stat small,
+.bosi-wrench-page .bw-eyebrow,
+.bosi-wrench-page .bw-model-top,
+.bosi-wrench-page .bw-model-top h3,
+.bosi-wrench-page .bw-model-top small,
+.bosi-wrench-page .bw-principle-side,
+.bosi-wrench-page .bw-principle-side strong,
+.bosi-wrench-page .bw-principle-side p,
+.bosi-wrench-page .bw-yellow-band,
+.bosi-wrench-page .bw-yellow-band strong,
+.bosi-wrench-page .bw-yellow-band span,
+.bosi-wrench-page .bw-model-label,
+.bosi-wrench-page .bw-faq-q,
+.bosi-wrench-page .bw-cta a {
+    color: #171717 !important;
+}
+.bosi-wrench-page .bw-hero-stat,
+.bosi-wrench-page .bw-eyebrow,
+.bosi-wrench-page .bw-principle-side,
+.bosi-wrench-page .bw-yellow-band,
+.bosi-wrench-page .bw-model-label,
+.bosi-wrench-page .bw-faq-q,
+.bosi-wrench-page .bw-cta a {
+    background-color: #f5c518 !important;
+}
+.bosi-wrench-page .bw-model-top {
+    background-color: #f5c518 !important;
+}
+.bosi-wrench-page .bw-model-body,
+.bosi-wrench-page .bw-model-body p,
+.bosi-wrench-page .bw-model-body li,
+.bosi-wrench-page .bw-model-body h3,
+.bosi-wrench-page .bw-model-spec div,
+.bosi-wrench-page .bw-model-spec strong,
+.bosi-wrench-page .bw-model-spec span,
+.bosi-wrench-page .bw-step,
+.bosi-wrench-page .bw-step h3,
+.bosi-wrench-page .bw-step p,
+.bosi-wrench-page .bw-guide-card,
+.bosi-wrench-page .bw-guide-card h3,
+.bosi-wrench-page .bw-guide-card p,
+.bosi-wrench-page .bw-selection-item,
+.bosi-wrench-page .bw-selection-item strong,
+.bosi-wrench-page .bw-selection-item p,
+.bosi-wrench-page .bw-spec-table td,
+.bosi-wrench-page .bw-spec-table td:first-child {
+    background-color: #ffffff !important;
+}
+.bosi-wrench-page .bw-model-body,
+.bosi-wrench-page .bw-model-body p,
+.bosi-wrench-page .bw-model-body li,
+.bosi-wrench-page .bw-step h3,
+.bosi-wrench-page .bw-guide-card h3,
+.bosi-wrench-page .bw-selection-item strong,
+.bosi-wrench-page .bw-spec-table td:first-child {
+    color: #252525 !important;
+}
+.bosi-wrench-page .bw-model-body p,
+.bosi-wrench-page .bw-step p,
+.bosi-wrench-page .bw-guide-card p,
+.bosi-wrench-page .bw-selection-item p,
+.bosi-wrench-page .bw-spec-table td {
+    color: #555555 !important;
+}
+.bosi-wrench-page .bw-spec-table th {
+    background: #f5c518 !important;
+    color: #171717 !important;
+}
+.bosi-wrench-page .bw-spec-table th:first-child {
+    background: #252525 !important;
+    color: #f5c518 !important;
+}
+@media (max-width: 900px) {
+    .bosi-wrench-page {
+        padding: 22px;
+    }
+    .bosi-wrench-page .bw-hero {
+        grid-template-columns: minmax(0, 1fr) 260px;
+    }
+    .bosi-wrench-page .bw-hero-copy {
+        padding: 34px 28px;
+    }
+    .bosi-wrench-page .bw-principle {
+        grid-template-columns: 1fr;
+    }
+    .bosi-wrench-page .bw-principle-side {
+        padding: 24px;
+    }
+    .bosi-wrench-page .bw-application-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 680px) {
+    .bosi-wrench-page {
+        padding: 15px;
+        border-radius: 8px;
+        font-size: 14px;
+    }
+    .bosi-wrench-page .bw-opening {
+        padding: 12px 2px 23px;
+    }
+    .bosi-wrench-page .bw-hero {
+        grid-template-columns: 1fr;
+        margin-bottom: 43px;
+    }
+    .bosi-wrench-page .bw-hero-copy {
+        padding: 29px 22px;
+    }
+    .bosi-wrench-page .bw-hero-stat {
+        min-height: 205px;
+        padding: 25px 18px;
+    }
+    .bosi-wrench-page .bw-section {
+        margin-bottom: 45px;
+    }
+    .bosi-wrench-page .bw-section-heading {
+        gap: 12px;
+        margin-bottom: 20px;
+        padding-bottom: 13px;
+    }
+    .bosi-wrench-page .bw-section-number {
+        width: 40px;
+        height: 40px;
+        flex-basis: 40px;
+        font-size: 16px;
+    }
+    .bosi-wrench-page .bw-model-grid,
+    .bosi-wrench-page .bw-steps,
+    .bosi-wrench-page .bw-selection-row,
+    .bosi-wrench-page .bw-guide {
+        grid-template-columns: 1fr;
+    }
+    .bosi-wrench-page .bw-model-body p {
+        min-height: 0;
+    }
+    .bosi-wrench-page .bw-application-grid {
+        grid-template-columns: 1fr;
+    }
+    .bosi-wrench-page .bw-application {
+        min-height: 0;
+    }
+    .bosi-wrench-page .bw-yellow-band {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 21px 18px;
+        gap: 18px 12px;
+    }
+    .bosi-wrench-page .bw-yellow-band div:nth-child(2) {
+        border-right: 0;
+    }
+    .bosi-wrench-page .bw-yellow-band div:nth-child(3),
+    .bosi-wrench-page .bw-yellow-band div:nth-child(4) {
+        padding-top: 12px;
+        border-top: 1px solid rgba(0,0,0,.2);
+    }
+    .bosi-wrench-page .bw-yellow-band strong {
+        font-size: 21px;
+    }
+    .bosi-wrench-page .bw-selection {
+        padding: 22px 17px;
+    }
+    .bosi-wrench-page .bw-faq-item {
+        grid-template-columns: 36px minmax(0, 1fr);
+        gap: 10px;
+    }
+    .bosi-wrench-page .bw-faq-q {
+        width: 33px;
+        height: 33px;
+        font-size: 12px;
+    }
+    .bosi-wrench-page .bw-cta {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 27px 21px;
+    }
+    .bosi-wrench-page .bw-cta a {
+        width: 100%;
+        text-align: center;
+    }
+}
+@media (max-width: 380px) {
+    .bosi-wrench-page {
+        padding: 11px;
+    }
+    .bosi-wrench-page .bw-model-spec {
+        grid-template-columns: 1fr 1fr;
+    }
+    .bosi-wrench-page .bw-model-top,
+    .bosi-wrench-page .bw-model-body {
+        padding-left: 17px;
+        padding-right: 17px;
+    }
+    .bosi-wrench-page .bw-yellow-band strong {
+        font-size: 19px;
+    }
+}
