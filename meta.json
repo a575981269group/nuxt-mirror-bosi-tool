@@ -1,0 +1,20 @@
+{
+  "slug": "bosi-tool",
+  "source": "https://www.bosi-tool.com/",
+  "title": "China OEM Hand & Power Tools Manufacturer - BOSI Tools Since 2003",
+  "h1": "20+ YEARS",
+  "css": [
+    "/bosi-tool/assets/0001-bootstrap.css",
+    "/bosi-tool/assets/0010-swiper.min.css",
+    "/bosi-tool/assets/0003-styles.css",
+    "/bosi-tool/assets/0004-animate.min.css",
+    "/bosi-tool/assets/0005-font-awesome.min.css",
+    "/bosi-tool/assets/0002-language.css",
+    "/bosi-tool/assets/0006-videobanner.css",
+    "/bosi-tool/assets/0012-online.css",
+    "/bosi-tool/assets/0011-privacy.css",
+    "/bosi-tool/assets/inline-1.css",
+    "/bosi-tool/assets/fonts-extra.css"
+  ],
+  "assets": 49
+}
